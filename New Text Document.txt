@@ -1,0 +1,22 @@
+# node
+node_modules/
+dist/
+build/
+
+# spring boot
+target/
+*.log
+
+# database
+*.mv.db
+*.trace.db
+
+# vscode
+.vscode/
+
+# system
+.DS_Store
+Thumbs.db
+
+# env
+.env

@@ -1,0 +1,141 @@
+/* Background gradient (different from login) */
+.register-wrapper {
+
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+
+}
+
+/* Card */
+.register-card {
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 12px;
+
+  width: 100%;
+  max-width: 400px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+
+  text-align: center;
+
+}
+
+/* Title */
+.register-title {
+
+  font-size: 28px;
+  font-weight: bold;
+
+}
+
+/* Subtitle */
+.register-subtitle {
+
+  color: gray;
+  margin-bottom: 20px;
+
+}
+
+/* Inputs */
+.register-input {
+
+  width: 100%;
+
+  padding: 12px;
+
+  margin-bottom: 15px;
+
+  border-radius: 6px;
+  border: 1px solid #ccc;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+
+}
+
+.register-input:focus {
+
+  border-color: #11998e;
+  outline: none;
+
+  box-shadow: 0 0 5px rgba(17,153,142,0.5);
+
+}
+
+/* Button */
+.register-button {
+
+  width: 100%;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: #11998e;
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+.register-button:hover {
+
+  background: #0e7c73;
+
+}
+
+/* Login link */
+.register-login {
+
+  margin-top: 15px;
+
+}
+
+.register-login a {
+
+  color: #11998e;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+}
+
+.register-login a:hover {
+
+  text-decoration: underline;
+
+}
+
+/* Error */
+.register-error {
+
+  background: #ffe0e0;
+
+  color: red;
+
+  padding: 10px;
+
+  margin-bottom: 15px;
+
+  border-radius: 6px;
+
+}

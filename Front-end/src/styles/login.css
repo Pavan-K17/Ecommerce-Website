@@ -1,0 +1,103 @@
+/* Full page center */
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card */
+.login-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+
+  width: 100%;
+  max-width: 400px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+
+  text-align: center;
+}
+
+/* Title */
+.login-title {
+  margin-bottom: 5px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Subtitle */
+.login-subtitle {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+
+  border-radius: 6px;
+  border: 1px solid #ccc;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+.login-input:focus {
+  border-color: #667eea;
+  outline: none;
+
+  box-shadow: 0 0 5px rgba(102,126,234,0.5);
+}
+
+/* Button */
+.login-button {
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #667eea;
+  color: white;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: #5a67d8;
+}
+
+/* Register text */
+.login-register {
+  margin-top: 15px;
+}
+
+.login-register a {
+  color: #667eea;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-register a:hover {
+  text-decoration: underline;
+}
+
+/* Error */
+.login-error {
+  background: #ffe0e0;
+  color: red;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+}
