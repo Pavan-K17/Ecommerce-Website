@@ -1,8 +1,7 @@
 package com.example.ecommerce_backend.controller;
 
 import com.example.ecommerce_backend.entity.Product;
-import com.example.ecommerce_backend.repository.ProductRepository;
-
+import com.example.ecommerce_backend.service.ProductService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -12,23 +11,19 @@ import java.util.List;
 @CrossOrigin(origins = "http://localhost:5173")
 public class ProductController {
 
-    private final ProductRepository repo;
+    private final ProductService productService;
 
-    public ProductController(ProductRepository repo) {
-        this.repo = repo;
+    public ProductController(ProductService productService) {
+        this.productService = productService;
     }
 
-    // ADD PRODUCT
     @PostMapping
     public Product addProduct(@RequestBody Product product) {
-        return repo.save(product);
+        return productService.addProduct(product);
     }
 
-    // GET ALL PRODUCTS
     @GetMapping
     public List<Product> getProducts() {
-        return repo.findAll();
+        return productService.getProducts();
     }
-
-
 }

@@ -1,7 +1,7 @@
 package com.example.ecommerce_backend.controller;
 
 import com.example.ecommerce_backend.entity.Order;
-import com.example.ecommerce_backend.repository.OrderRepository;
+import com.example.ecommerce_backend.service.OrderService;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -9,15 +9,14 @@ import org.springframework.web.bind.annotation.*;
 @CrossOrigin
 public class OrderController {
 
-    private final OrderRepository repo;
+    private final OrderService orderService;
 
-    public OrderController(OrderRepository repo) {
-        this.repo = repo;
+    public OrderController(OrderService orderService) {
+        this.orderService = orderService;
     }
 
     @PostMapping
     public String placeOrder(@RequestBody Order order) {
-        repo.save(order);
-        return "Order placed";
+        return orderService.placeOrder(order);
     }
 }
